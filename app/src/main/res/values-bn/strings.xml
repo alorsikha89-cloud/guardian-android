@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Guardian</string>
+
+    <!-- Bottom Tabs -->
+    <string name="tab_home">হোম</string>
+    <string name="tab_scanner">অ্যাপ স্ক্যানার</string>
+    <string name="tab_protection">সুরক্ষা</string>
+    <string name="tab_ai">AI সহকারী</string>
+
+    <!-- Common -->
+    <string name="back">ফিরে যান</string>
+    <string name="close">বন্ধ করুন</string>
+    <string name="save">সংরক্ষণ করুন</string>
+    <string name="clear">মুছুন</string>
+    <string name="clear_all">সব মুছুন</string>
+    <string name="allow">অনুমতি দিন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="settings_title">সেটিংস</string>
+
+    <!-- Notifications & Overlay -->
+    <string name="notification_channel_overlay">Guardian Overlay</string>
+    <string name="notification_channel_overlay_desc">স্ক্রিনের উপরে Guardian চকোলেট বার নিরাপত্তা স্ট্রিপ চালু রাখে</string>
+    <string name="notification_channel_alerts">Guardian নিরাপত্তা সতর্কতা</string>
+    <string name="notification_channel_alerts_desc">সন্দেহজনক ওভারলে, ফিশিং লিংক এবং ঝুঁকিপূর্ণ অ্যাপের সতর্কবার্তা</string>
+    <string name="overlay_notification_title">Guardian সুরক্ষা চালু আছে</string>
+    <string name="overlay_notification_text">Guardian খুলতে স্ক্রিনের উপরের চকোলেট বারে ট্যাপ করুন</string>
+    <string name="overlay_quick_menu_title">Guardian কুইক মেনু</string>
+    <string name="overlay_menu_open_scanner">স্ক্যানার খুলুন</string>
+
+    <!-- Overlay Onboarding -->
+    <string name="overlay_onboarding_title">Guardian নিরাপত্তা বার চালু করুন</string>
+    <string name="overlay_onboarding_desc">Guardian আপনার স্ক্রিনের একদম উপরে একটি ছোট ও সুন্দর চকোলেট বার হিসেবে থাকবে। এতে ট্যাপ করে এক ক্লিকে ফোনের নিরাপত্তা যাচাই, অজানা কল ব্লক এবং স্ক্যানার ব্যবহার করতে পারবেন। অনুগ্রহ করে \"Display over other apps\" অনুমতি দিন।</string>
+    <string name="grant_overlay_permission">ওভারলে অনুমতি দিন</string>
+    <string name="skip_for_now">পরে করব</string>
+
+    <!-- Home Dashboard -->
+    <string name="phone_protected">আপনার ফোন সুরক্ষিত</string>
+    <string name="risky_apps_found_subtitle">%1$dটি ঝুঁকিপূর্ণ বা অতি-ঝুঁকিপূর্ণ অ্যাপ পাওয়া গেছে</string>
+    <string name="stat_apps_scanned">স্ক্যান করা অ্যাপ</string>
+    <string name="stat_risky_apps">ঝুঁকিপূর্ণ অ্যাপ</string>
+    <string name="stat_blocked_calls">ব্লক করা কল</string>
+    <string name="scan_now">স্ক্যান করুন</string>
+    <string name="recent_alerts_title">সাম্প্রতিক সতর্কতা</string>
+    <string name="no_recent_alerts">এখনো কোনো সতর্কতা নেই। ইনস্টল করা অ্যাপ পরীক্ষা করতে স্ক্যান করুন।</string>
+
+    <!-- App Scanner & Detail -->
+    <string name="scanner_title">অ্যাপ ঝুঁকি স্ক্যানার</string>
+    <string name="search_apps_hint">অ্যাপ বা প্যাকেজ নাম খুঁজুন…</string>
+    <string name="filter_all">সব (%1$d)</string>
+    <string name="scanning_in_progress">ইনস্টল করা অ্যাপ স্ক্যান করা হচ্ছে…</string>
+    <string name="perm_chip_accessibility">AccessibilityService</string>
+    <string name="perm_chip_overlay">Overlay (অন্যান্য অ্যাপের উপর)</string>
+    <string name="perm_chip_read_sms">READ_SMS</string>
+    <string name="perm_chip_read_call_log">READ_CALL_LOG</string>
+    <string name="perm_chip_read_contacts">READ_CONTACTS</string>
+    <string name="explain_with_ai">AI দিয়ে ব্যাখ্যা করুন</string>
+    <string name="open_app_info">অ্যাপ তথ্য</string>
+    <string name="install_source_label">ইনস্টল উৎস</string>
+    <string name="install_source_play_store">Google Play Store</string>
+    <string name="install_source_system">সিস্টেম অ্যাপ</string>
+    <string name="install_source_unknown">অজানা উৎস (Unknown)</string>
+    <string name="installer_package_label">ইনস্টলার প্যাকেজ: %1$s</string>
+    <string name="risky_permissions_header">ঝুঁকিপূর্ণ অনুমতিসমূহ</string>
+    <string name="all_granted_permissions_header">অনুমোদিত সকল অনুমতি (%1$d)</string>
+    <string name="no_granted_permissions">কোনো বিশেষ বা রানটাইম অনুমতি দেওয়া হয়নি।</string>
+
+    <!-- Call Screening, Phishing & Overlay Shield -->
+    <string name="block_unknown_numbers">অজানা নম্বর ব্লক করুন</string>
+    <string name="call_screening_subtitle">কন্টাক্টে সেভ না থাকা নম্বর থেকে কল নীরবে প্রত্যাখ্যান করবে</string>
+    <string name="call_screening_android10_note">CallScreeningService-এর জন্য Android 10 বা তার নতুন সংস্করণ প্রয়োজন।</string>
+    <string name="call_screening_role_missing">অনুরোধ করলে Guardian-কে Call Screening অ্যাপ হিসেবে নির্বাচন করুন।</string>
+    <string name="unknown_private_number">অজানা / প্রাইভেট নম্বর</string>
+    <string name="blocked_reason_not_in_contacts">কন্টাক্টে নেই</string>
+    <string name="alert_call_blocked_title">অজানা কল ব্লক করা হয়েছে</string>
+    <string name="alert_call_blocked_desc">%1$s নম্বর থেকে আসা কল নীরবে ব্লক করা হয়েছে</string>
+    <string name="blocked_calls_history_title">ব্লক করা কলের তালিকা</string>
+    <string name="no_blocked_calls">এখনো কোনো কল ব্লক করা হয়নি।</string>
+
+    <string name="phishing_monitor_title">ক্লিপবোর্ড ফিশিং সুরক্ষা</string>
+    <string name="phishing_monitor_desc">কপি করা লিংকে নকল ডোমেইন (যেমন g00gle.com, paypa1.com) আছে কিনা পরীক্ষা করে</string>
+    <string name="phishing_test_hint">পরীক্ষা করতে লিংক লিখুন বা পেস্ট করুন</string>
+    <string name="phishing_check_button">লিংক যাচাই করুন</string>
+    <string name="phishing_test_danger">সতর্কতা! সন্দেহজনক ফিশিং লিংক (%1$s), যা %2$s নকল করছে।</string>
+    <string name="phishing_test_safe">এই টেক্সটে কোনো ফিশিং লিংক পাওয়া যায়নি।</string>
+    <string name="phishing_alert_title">সন্দেহজনক ফিশিং লিংক শনাক্ত!</string>
+    <string name="phishing_alert_brand_desc">কপি করা %1$s লিংকটি নকল %2$s সাইটের মতো মনে হচ্ছে!</string>
+    <string name="phishing_alert_desc">ক্লিপবোর্ডে সন্দেহজনক লিংক পাওয়া গেছে: %1$s</string>
+
+    <string name="sensitive_overlay_title">সংবেদনশীল স্ক্রিন ওভারলে সুরক্ষা</string>
+    <string name="sensitive_overlay_desc">Gmail, Facebook ও ব্যাংকিং অ্যাপে সন্দেহজনক ওভারলে থেকে সুরক্ষা দেয় (HIDE_OVERLAY_WINDOWS)</string>
+    <string name="enable_usage_access">ব্যাকগ্রাউন্ড সুরক্ষার জন্য Usage Access চালু করুন</string>
+    <string name="suspicious_overlay_alert_title">সন্দেহজনক ওভারলে শনাক্ত হয়েছে</string>
+    <string name="suspicious_overlay_alert_desc">সংবেদনশীল অ্যাপ চলাকালীন অন্য অ্যাপ (%1$s)-এর ওভারলে অনুমতি সক্রিয় রয়েছে।</string>
+
+    <!-- Scan Alerts -->
+    <string name="alert_scan_risk_title">%1$dটি ঝুঁকিপূর্ণ অ্যাপ শনাক্ত হয়েছে</string>
+    <string name="alert_scan_risk_desc">Critical: %1$d, High: %2$d। প্রথমে %3$s যাচাই করুন।</string>
+    <string name="alert_scan_clean_title">অ্যাপ স্ক্যান নিরাপদে সম্পন্ন</string>
+    <string name="alert_scan_clean_desc">%1$dটি অ্যাপ স্ক্যান করা হয়েছে, বড় কোনো ঝুঁকি পাওয়া যায়নি।</string>
+
+    <!-- AI Assistant -->
+    <string name="ai_assistant_title">AI নিরাপত্তা সহকারী</string>
+    <string name="ai_assistant_desc">আপনার ঐচ্ছিক Gemini API কী ব্যবহার করে অ্যাপের ঝুঁকি ও অনুমতি সহজ বাংলায় ব্যাখ্যা করে।</string>
+    <string name="ai_no_key_title">Gemini API কী সেট করা নেই</string>
+    <string name="ai_no_key_desc">AI ব্যাখ্যা পেতে সেটিংস থেকে আপনার Gemini API কী যোগ করুন। কী ছাড়াও ফোনের সব স্থানীয় সুরক্ষা স্বাভাবিকভাবে কাজ করবে।</string>
+    <string name="ai_go_to_settings">সেটিংসে যান</string>
+    <string name="ai_analyze_phone_button">AI দিয়ে ফোনের নিরাপত্তা বিশ্লেষণ করুন</string>
+    <string name="ai_snapshot_title">স্থানীয় ঝুঁকির সারসংক্ষেপ</string>
+    <string name="ai_snapshot_accessibility">AccessibilityService চালু থাকা অ্যাপ: %1$dটি</string>
+    <string name="ai_snapshot_overlay">Overlay অনুমতি থাকা অ্যাপ: %1$dটি</string>
+    <string name="ai_sheet_title">AI বিশ্লেষণ: %1$s</string>
+    <string name="ai_overall_subject">সম্পূর্ণ ফোনের নিরাপত্তা</string>
+    <string name="ai_loading">Gemini AI বিশ্লেষণ করছে…</string>
+    <string name="ai_error_generic">এই মুহূর্তে Gemini API-তে সংযোগ করা যায়নি।</string>
+
+    <!-- Settings & About Permissions -->
+    <string name="setting_overlay_bar">চকোলেট বার ওভারলে</string>
+    <string name="setting_overlay_bar_desc">স্ক্রিনের উপরে ড্র্যাগযোগ্য Guardian বার দেখান</string>
+    <string name="setting_language">ভাষা (Language)</string>
+    <string name="setting_gemini_key_title">Gemini API কী (ঐচ্ছিক)</string>
+    <string name="setting_gemini_key_desc">EncryptedSharedPreferences ব্যবহার করে নিরাপদভাবে ফোনে সংরক্ষিত হয়</string>
+    <string name="setting_gemini_key_hint">Gemini API কী লিখুন</string>
+
+    <string name="battery_opt_title">ব্যাকগ্রাউন্ড সুরক্ষা স্থায়িত্ব</string>
+    <string name="battery_opt_exempted">Guardian ইতিমধ্যেই ব্যাটারি অপ্টিমাইজেশন থেকে অব্যাহতি পেয়েছে।</string>
+    <string name="battery_opt_desc">চকোলেট বার ওভারলে এবং কল স্ক্রিনিং নিরবচ্ছিন্ন রাখতে ব্যাটারি অপ্টিমাইজেশন বন্ধ করুন।</string>
+    <string name="battery_opt_button">ব্যাটারি অপ্টিমাইজেশন বন্ধ করুন</string>
+
+    <string name="about_permissions_title">অ্যাপ সম্পর্কে ও অনুমতির ব্যাখ্যা</string>
+    <string name="about_perm_overlay">স্ক্রিনের উপরে ৪৮dp চকোলেট বার নিরাপত্তা স্ট্রিপ প্রদর্শনের জন্য ব্যবহৃত হয়।</string>
+    <string name="about_perm_scanner">ইনস্টল করা অ্যাপগুলোতে AccessibilityService, Overlay এবং SMS/কল/কন্টাক্ট অনুমতি আছে কিনা তা স্ক্যান করে।</string>
+    <string name="about_perm_calls">কন্টাক্টে সেভ থাকা নম্বর যাচাই করে অজানা কল নীরবে ব্লক করার জন্য ব্যবহৃত হয় (আপনার কোনো তথ্য বাইরে পাঠানো হয় না)।</string>
+    <string name="about_perm_foreground">চকোলেট বার ওভারলে ও ক্লিপবোর্ড ফিশিং সুরক্ষা সচল রাখতে এবং সতর্কবার্তা দেখাতে ব্যবহৃত হয়।</string>
+    <string name="about_perm_hide_overlay">সংবেদনশীল স্ক্রিনে অন্য অ্যাপের ওভারলে লুকাতে এবং সন্দেহজনক ওভারলে শনাক্ত হলে সতর্ক করতে ব্যবহৃত হয়।</string>
+
+    <!-- Runtime Rationales -->
+    <string name="rationale_contacts_title">কন্টাক্টস অনুমতি প্রয়োজন</string>
+    <string name="rationale_contacts_desc">আপনার পরিচিত বন্ধু ও পরিবারের কল যেন ব্লক না হয়, সেজন্য Guardian শুধুমাত্র ফোনের ভেতরেই কন্টাক্টস তালিকা যাচাই করে।</string>
+    <string name="rationale_notifications_title">সতর্কতা নোটিফিকেশন চালু করুন</string>
+    <string name="rationale_notifications_desc">ফিশিং লিংক বা সন্দেহজনক ওভারলে শনাক্ত হলে সাথে সাথে সতর্কবার্তা পেতে নোটিফিকেশন অনুমতি দিন।</string>
+</resources>

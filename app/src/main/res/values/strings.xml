@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Guardian</string>
+
+    <!-- Bottom Tabs -->
+    <string name="tab_home">Home</string>
+    <string name="tab_scanner">Scanner</string>
+    <string name="tab_protection">Protection</string>
+    <string name="tab_ai">AI Assistant</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="save">Save</string>
+    <string name="clear">Clear</string>
+    <string name="clear_all">Clear all</string>
+    <string name="allow">Allow</string>
+    <string name="cancel">Cancel</string>
+    <string name="settings_title">Settings</string>
+
+    <!-- Notifications & Overlay -->
+    <string name="notification_channel_overlay">Guardian Overlay</string>
+    <string name="notification_channel_overlay_desc">Keeps the Guardian Chocolate Bar security strip active on screen</string>
+    <string name="notification_channel_alerts">Guardian Security Alerts</string>
+    <string name="notification_channel_alerts_desc">Alerts for suspicious overlays, phishing links, and risky scans</string>
+    <string name="overlay_notification_title">Guardian Protection Active</string>
+    <string name="overlay_notification_text">Tap the top Chocolate Bar anytime to open Guardian</string>
+    <string name="overlay_quick_menu_title">Guardian Quick Menu</string>
+    <string name="overlay_menu_open_scanner">Open Scanner</string>
+
+    <!-- Overlay Onboarding -->
+    <string name="overlay_onboarding_title">Enable the Guardian Security Bar</string>
+    <string name="overlay_onboarding_desc">Guardian displays a gentle Chocolate Bar at the top of your screen so you can check phone safety, toggle call blocking, or open the scanner with one tap. Please grant the "Display over other apps" permission.</string>
+    <string name="grant_overlay_permission">Grant Overlay Permission</string>
+    <string name="skip_for_now">Skip for now</string>
+
+    <!-- Home Dashboard -->
+    <string name="phone_protected">Your phone is protected</string>
+    <string name="risky_apps_found_subtitle">%1$d high-risk or critical apps found</string>
+    <string name="stat_apps_scanned">Apps scanned</string>
+    <string name="stat_risky_apps">Risky apps</string>
+    <string name="stat_blocked_calls">Blocked calls</string>
+    <string name="scan_now">Scan Now</string>
+    <string name="recent_alerts_title">Recent Alerts</string>
+    <string name="no_recent_alerts">No security alerts yet. Run a scan to check installed apps.</string>
+
+    <!-- App Scanner & Detail -->
+    <string name="scanner_title">App Risk Scanner</string>
+    <string name="search_apps_hint">Search app or package name…</string>
+    <string name="filter_all">All (%1$d)</string>
+    <string name="scanning_in_progress">Scanning installed apps…</string>
+    <string name="perm_chip_accessibility">AccessibilityService</string>
+    <string name="perm_chip_overlay">Overlay (Draw on top)</string>
+    <string name="perm_chip_read_sms">READ_SMS</string>
+    <string name="perm_chip_read_call_log">READ_CALL_LOG</string>
+    <string name="perm_chip_read_contacts">READ_CONTACTS</string>
+    <string name="explain_with_ai">Explain with AI</string>
+    <string name="open_app_info">App Info</string>
+    <string name="install_source_label">Install source</string>
+    <string name="install_source_play_store">Google Play Store</string>
+    <string name="install_source_system">System App</string>
+    <string name="install_source_unknown">Unknown Source</string>
+    <string name="installer_package_label">Installer package: %1$s</string>
+    <string name="risky_permissions_header">Risky Permissions</string>
+    <string name="all_granted_permissions_header">All Granted Permissions (%1$d)</string>
+    <string name="no_granted_permissions">No runtime or special permissions granted.</string>
+
+    <!-- Call Screening, Phishing & Overlay Shield -->
+    <string name="block_unknown_numbers">Block unknown numbers</string>
+    <string name="call_screening_subtitle">Silently reject callers not saved in your contacts</string>
+    <string name="call_screening_android10_note">Requires Android 10 or newer for CallScreeningService.</string>
+    <string name="call_screening_role_missing">Set Guardian as the Call Screening app when prompted.</string>
+    <string name="unknown_private_number">Unknown / Private Number</string>
+    <string name="blocked_reason_not_in_contacts">Not in contacts</string>
+    <string name="alert_call_blocked_title">Unknown Call Blocked</string>
+    <string name="alert_call_blocked_desc">Silently blocked call from %1$s</string>
+    <string name="blocked_calls_history_title">Blocked Calls Log</string>
+    <string name="no_blocked_calls">No calls have been blocked yet.</string>
+
+    <string name="phishing_monitor_title">Clipboard Phishing Shield</string>
+    <string name="phishing_monitor_desc">Scans copied links for lookalike phishing domains (e.g. g00gle.com, paypa1.com)</string>
+    <string name="phishing_test_hint">Paste or type a URL to test</string>
+    <string name="phishing_check_button">Check Link</string>
+    <string name="phishing_test_danger">Warning! Suspicious lookalike URL (%1$s) mimicking %2$s.</string>
+    <string name="phishing_test_safe">No phishing pattern detected in this text.</string>
+    <string name="phishing_alert_title">Phishing Link Detected</string>
+    <string name="phishing_alert_brand_desc">Copied link %1$s looks like a fake %2$s domain!</string>
+    <string name="phishing_alert_desc">Suspicious link detected in clipboard: %1$s</string>
+
+    <string name="sensitive_overlay_title">Sensitive Screen Overlay Shield</string>
+    <string name="sensitive_overlay_desc">Protects Gmail, Facebook &amp; banking apps from suspicious overlays (HIDE_OVERLAY_WINDOWS)</string>
+    <string name="enable_usage_access">Enable Usage Access for background check</string>
+    <string name="suspicious_overlay_alert_title">Suspicious overlay detected</string>
+    <string name="suspicious_overlay_alert_desc">Another app (%1$s) has overlay permission active while a sensitive app is open.</string>
+
+    <!-- Scan Alerts -->
+    <string name="alert_scan_risk_title">%1$d risky apps detected</string>
+    <string name="alert_scan_risk_desc">Critical: %1$d, High: %2$d. Review %3$s first.</string>
+    <string name="alert_scan_clean_title">App scan completed safely</string>
+    <string name="alert_scan_clean_desc">Scanned %1$d installed apps with no high-risk threats found.</string>
+
+    <!-- AI Assistant -->
+    <string name="ai_assistant_title">AI Security Assistant</string>
+    <string name="ai_assistant_desc">Powered by your optional Gemini API key to explain app permissions and phone risks in plain language.</string>
+    <string name="ai_no_key_title">Gemini API key not configured</string>
+    <string name="ai_no_key_desc">Add your Gemini API key in Settings to unlock AI explanations. Without a key, AI buttons stay hidden and all local protections continue working normally.</string>
+    <string name="ai_go_to_settings">Open Settings</string>
+    <string name="ai_analyze_phone_button">Analyze Phone Security with AI</string>
+    <string name="ai_snapshot_title">Local Risk Snapshot</string>
+    <string name="ai_snapshot_accessibility">Apps with AccessibilityService enabled: %1$d</string>
+    <string name="ai_snapshot_overlay">Apps with Overlay permission: %1$d</string>
+    <string name="ai_sheet_title">AI Analysis: %1$s</string>
+    <string name="ai_overall_subject">Overall Phone Security</string>
+    <string name="ai_loading">Asking Gemini AI…</string>
+    <string name="ai_error_generic">Unable to reach Gemini API right now.</string>
+
+    <!-- Settings & About Permissions -->
+    <string name="setting_overlay_bar">Chocolate Bar Overlay</string>
+    <string name="setting_overlay_bar_desc">Show persistent draggable Guardian bar at top of screen</string>
+    <string name="setting_language">Language</string>
+    <string name="setting_gemini_key_title">Gemini API Key (Optional)</string>
+    <string name="setting_gemini_key_desc">Stored securely on-device using EncryptedSharedPreferences</string>
+    <string name="setting_gemini_key_hint">Enter Gemini API key</string>
+
+    <string name="battery_opt_title">Background Protection Reliability</string>
+    <string name="battery_opt_exempted">Battery optimization is already exempted for Guardian.</string>
+    <string name="battery_opt_desc">Exempt Guardian from battery optimization so the overlay bar and call protection stay active reliably.</string>
+    <string name="battery_opt_button">Disable Battery Optimization</string>
+
+    <string name="about_permissions_title">About &amp; Permissions Explained</string>
+    <string name="about_perm_overlay">Draws the persistent 48dp Chocolate Bar security strip at the top of the screen.</string>
+    <string name="about_perm_scanner">Scans installed apps to identify enabled AccessibilityServices, overlay apps, and SMS/call/contact permissions.</string>
+    <string name="about_perm_calls">Screens incoming calls locally against your saved contacts to silently block unknown callers.</string>
+    <string name="about_perm_foreground">Keeps the overlay bar and clipboard phishing monitor running reliably and sends security alerts.</string>
+    <string name="about_perm_hide_overlay">Prevents other apps from drawing overlays on sensitive screens and alerts you when suspicious overlays appear.</string>
+
+    <!-- Runtime Rationales -->
+    <string name="rationale_contacts_title">Contacts Permission Needed</string>
+    <string name="rationale_contacts_desc">Guardian checks your contacts locally so known friends and family are never blocked when Call Screening is active.</string>
+    <string name="rationale_notifications_title">Enable Security Notifications</string>
+    <string name="rationale_notifications_desc">Allow notifications so Guardian can alert you immediately about phishing links or suspicious overlays.</string>
+</resources>
